@@ -8,8 +8,6 @@ from astrbot.core.message.components import Image
 from .config import PluginConfig
 from .game_service import GameService
 
-PLUGIN_NAME = "astrbot_plugin_minesweeper"
-
 
 class WebController:
     """Expose the shared Minesweeper service to plugin Pages."""
@@ -49,7 +47,7 @@ class WebController:
         ]
         for route, handler, methods, description in routes:
             context.register_web_api(
-                f"/{PLUGIN_NAME}{route}", handler, methods, description
+                f"/{self.cfg._plugin_name}{route}", handler, methods, description
             )
 
     async def list_games(self):
