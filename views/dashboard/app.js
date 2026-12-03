@@ -45,7 +45,7 @@ const elements = {
 };
 
 function t(key, fallback) {
-  return bridge.t(`pages.dashboard.${key}`, fallback);
+  return bridge.t(`views.dashboard.${key}`, fallback);
 }
 
 function formatElapsed(seconds) {
@@ -55,7 +55,7 @@ function formatElapsed(seconds) {
 }
 
 function renderText() {
-  document.title = t("title", "Minesweeper");
+  document.title = bridge.t("views.dashboard.title", "Minesweeper");
   elements.home.textContent = "\u2302";
   elements.home.setAttribute("aria-label", t("home", "Home"));
   elements.home.title = t("home", "Home");

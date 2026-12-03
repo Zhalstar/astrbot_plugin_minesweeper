@@ -1,5 +1,8 @@
 {
-  "pages": {
+  "metadata": {
+    "display_name": "Minesweeper"
+  },
+  "views": {
     "dashboard": {
       "title": "Minesweeper",
       "session": "Session",

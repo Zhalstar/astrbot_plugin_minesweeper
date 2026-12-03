@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v1.3.3
+
+- 将扫雷页面迁移到 AstrBot 插件视图，更新视图注册和中英文名称。
+
 ## v1.3.2
 
 - 仓库迁移到 https://github.com/Zhalstar 账号下

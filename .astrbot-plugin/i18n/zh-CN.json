@@ -1,7 +1,10 @@
 {
-  "pages": {
+  "metadata": {
+    "display_name": "扫雷游戏"
+  },
+  "views": {
     "dashboard": {
-      "title": "扫雷",
+      "title": "扫雷游戏",
       "session": "会话",
       "difficulty": "难度",
       "start": "开始",
